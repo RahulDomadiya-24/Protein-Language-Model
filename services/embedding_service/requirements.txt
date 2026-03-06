@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+torch
+fair-esm
+transformers
+sentencepiece
+faiss-cpu
+numpy
+pydantic
+huggingface-hub

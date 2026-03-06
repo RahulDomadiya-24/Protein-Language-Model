@@ -1,0 +1,69 @@
+# =========================
+# Python cache
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# Virtual environments
+# =========================
+venv/
+.env/
+.venv/
+
+services/embedding_service/venv/
+services/main_api/venv/
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+
+# =========================
+# Jupyter checkpoints
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# HuggingFace model cache
+# =========================
+.cache/
+huggingface/
+~/.cache/huggingface/
+
+# =========================
+# PyTorch model files
+# =========================
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# =========================
+# FAISS index files
+# =========================
+*.index
+*.faiss
+
+# =========================
+# Environment variables
+# =========================
+.env
+
+# =========================
+# Temporary files
+# =========================
+tmp/
+temp/
